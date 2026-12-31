@@ -52,7 +52,17 @@ export default function Home() {
 
   return (
     <main className={`pagina-principala ${tema}`}>
+      <header className="absolute top-6 right-6 flex gap-3 z-10">
 
+      <Link href="/login" className="border border-[#D4AF37] rounded-lg px-5 py-2 text-white hover:bg-[#890034] transition-colors">
+        Login
+      </Link>
+
+      <Link href="/register" className="bg-[#D4AF37] text-[#650021] rounded-lg px-5 py-2 font-semibold hover:bg-[#F0D98D] transition-colors">
+        Sign up
+      </Link>
+
+    </header>
       {/* Secțiunea 1: Titlul */}
       <section className="min-h-screen flex flex-col items-center justify-center text-center px-6">
         <h1 className="reveal text-6xl md:text-8xl font-bold">
@@ -60,7 +70,7 @@ export default function Home() {
         </h1>
         <p className="reveal reveal-delay-1 mt-4 text-2xl">NeurON. Stres OFF.</p>
         <p className="reveal reveal-delay-2 mt-4">Asistentul tău inteligent de studiu.</p>
-        <a href="#functionalitati" className={`reveal reveal-delay-3 mt-10 inline-block ${accent}`}>
+        <a href="#functionalitati" className={`mt-10 inline-block ${accent}`}>
           Descoperă NeurON ↓
         </a>
       </section>
